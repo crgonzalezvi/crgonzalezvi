@@ -2,7 +2,7 @@
 
 Desarrollador Web y de Software (Freelance · Full-Stack / Backend) — Manizales, Colombia
 
-[Portafolio](https://crgonzalezvi.github.io/) · [LinkedIn](https://www.linkedin.com/in/cristiancgonzalezvi/) · [crgonzalezvi@gmail.com](mailto:crgonzalezvi@gmail.com)
+[Portafolio](https://crgonzalezvi.github.io/portafolio/) · [LinkedIn](https://www.linkedin.com/in/cristiancgonzalezvi/) · [crgonzalezvi@gmail.com](mailto:crgonzalezvi@gmail.com)
 
 ## Resumen
 
