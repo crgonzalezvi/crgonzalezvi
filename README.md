@@ -35,7 +35,6 @@ Estudiante de Administración de Sistemas Informáticos en la Universidad Nacion
 | **SisInv** | React, API Gateway, Microservicios, MySQL, JWT, Kubernetes (Minikube), Locust | Plataforma de gestión de inventario en microservicios (5 servicios aislados) con JWT/RBAC, Kardex, transferencias entre bodegas, Circuit Breaker, despliegue en Kubernetes (HPA/PVCs) y pruebas de carga con Locust. | [sisinv-proyecto](https://github.com/crgonzalezvi/sisinv-proyecto) |
 | **Motor Autónomo de Auditoría y Remediación WCAG 2.2 AA** | Playwright, Puppeteer, Agentes de código (IA), WCAG 2.2 AA | Diseño y arquitectura de un motor autónomo con navegadores headless y agentes de código para detectar y remediar problemas de accesibilidad web bajo el estándar WCAG 2.2 AA. | [auditor-wac](https://github.com/crgonzalezvi/auditor-wac) |
 | **MedySync** | Laravel 10, PHP 8.1+, Blade, Bootstrap 5, Vite, MySQL, Jitsi Meet | Plataforma web de gestión de citas médicas con control de roles, validación de agendas, historial médico, autocompletado de medicamentos vía API CIMA y videollamadas. | [medysinc](https://github.com/crgonzalezvi/medysinc) |
-| **Arquitecturas ERP** | SAP Business One, Siigo, Odoo | Repositorio de investigación sobre arquitecturas de sistemas ERP. | *Por enlazar* <!-- Reemplazar con URL del repositorio --> |
 | **Portafolio** | Web | Sitio web personal con perfil profesional y proyectos públicos. | [crgonzalezvi.github.io](https://crgonzalezvi.github.io/) |
 
 <details>
